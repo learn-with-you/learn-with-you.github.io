@@ -1,0 +1,5 @@
+{
+  "title": "Đường tròn van Lamoen: sáu tâm rải rác, một đường tròn chung",
+  "description": "Vẽ ba đường trung tuyến của một tam giác bất kỳ: chúng cắt tam giác thành sáu tam giác nhỏ. Vẽ đường tròn ngoại tiếp của từng tam giác nhỏ và đánh dấu sáu tâm. Sáu điểm nằm rải rác khắp hình, vậy mà cả sáu luôn nằm trên cùng một đường tròn.\n\nTrong phim, tam giác thành một cỗ máy thanh dẹt: trung tuyến là thanh truyền, sáu tâm là sáu chốt, và một vòng lớn hạ xuống chạm đúng cả sáu chốt. Kéo đỉnh A đi nơi khác, tam giác đổi dạng, sáu tâm dịch chuyển, nhưng khoảng cách từ tâm vòng tới sáu điểm vẫn luôn bằng nhau. Mọi con số trên màn hình đều được tính lại ở mỗi khung hình.\n\nĐó là đường tròn van Lamoen. Tâm của nó được đánh số X(1153) trong Bách khoa toàn thư về các tâm của tam giác. Floor van Lamoen nêu bài toán năm 2000 trên tạp chí American Mathematical Monthly; Kin Y. Li đưa ra chứng minh năm 2001.\n\nNguồn tham khảo: Wikipedia tiếng Việt\n\n#toanhoc #hinhhoc #vanLamoen #tamgiac #hoctoan #Shorts",
+  "url": "https://www.youtube.com/watch?v=su818crK3vU"
+}

@@ -1,23 +1,130 @@
 <!doctype html>
 <html lang="vi">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Learn With You</title>
-<style>
-body{margin:0;min-height:100svh;display:grid;place-items:center;background:#fff9e9;color:#183e37;font:1.15rem/1.6 system-ui,sans-serif}
-main{width:min(84%,62rem);padding:4rem 0}
-h1{font: bold clamp(3.8rem,12vw,9rem)/.95 Georgia,serif;letter-spacing:-.065em;margin:.3em 0}
-em{color:#b14325}
-a{display:inline-block;color:inherit;text-underline-offset:.35em;margin-top:2rem}
-</style>
-<main>
-<svg width="86" height="64" viewBox="0 0 86 64" aria-hidden="true">
-<circle cx="43" cy="22" r="18" fill="#ffb733"/>
-<path d="M3 24Q26 23 43 36Q60 23 83 24V53Q60 52 43 63Q26 52 3 53Z" fill="#183e37"/>
-<path d="M43 37V63" stroke="#fff9e9" stroke-width="3"/>
-</svg>
-<h1>Learn <em>With You</em></h1>
-<p>Cùng nhau học mỗi ngày. Những bài viết đầu tiên sẽ sớm có mặt ở đây.</p>
-<a href="https://github.com/learn-with-you">Ghé thăm GitHub ↗</a>
-</main>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learn With You</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: auto;
+      width: min(92%, 960px);
+      background: #fffaf0;
+      color: #183e37;
+      font: 16px/1.5 system-ui, sans-serif;
+    }
+    a { color: inherit; text-decoration: none }
+    a:focus-visible { outline: 3px solid #ba4926; outline-offset: 4px }
+    header, .brand, .heading, nav, h1 { display: flex; align-items: center }
+    header, .heading { justify-content: space-between }
+    header { padding: 22px 0; border-bottom: 1px solid #deded0 }
+    .brand { gap: 10px; font: bold clamp(22px, 4vw, 32px) Georgia, serif; letter-spacing: -.045em }
+    em { color: #b14325 }
+    .github { font-size: 14px; font-weight: 600 }
+    .heading { margin: 32px 0 22px; flex-wrap: wrap; gap: 14px }
+    h1 { margin: 0; gap: 12px; font-size: clamp(24px, 4vw, 32px); letter-spacing: -.04em }
+    #count { padding: 3px 10px; border-radius: 20px; background: #ffdf98; font-size: 15px; letter-spacing: 0 }
+    #grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 24px }
+    .card { border-radius: 16px; overflow-wrap: anywhere }
+    img { display: block; width: 100%; aspect-ratio: 9/16; object-fit: contain; background: #173831; border-radius: 16px }
+    h2 { margin: 12px 0 5px; font-size: 18px; line-height: 1.4; letter-spacing: -.02em }
+    time { font-size: 14px; color: #596d63 }
+    .card:hover h2, .github:hover { color: #aa401f; text-decoration: underline; text-underline-offset: 3px }
+    nav { justify-content: center; gap: 5px; font-size: 14px; font-weight: 600 }
+    nav a, nav span { display: grid; place-items: center; min-width: 36px; height: 38px; border-radius: 10px }
+    nav a:hover { background: #f5e8cf }
+    nav [aria-current] { background: #183e37; color: white }
+    nav .dots { min-width: 16px }
+    nav .arrow { border: 1px solid #d2d8cc; font-size: 20px }
+    span.arrow { opacity: .35 }
+    main > nav { margin: 40px 0 60px }
+    @media (max-width: 760px) {
+      #grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 16px }
+      .heading { margin: 20px 0 }
+    }
+    @media (max-width: 540px) {
+      #grid { grid-template-columns: minmax(0, 1fr); max-width: 330px; margin: auto }
+      .heading { flex-direction: column }
+      nav { gap: 2px }
+      nav a, nav span { min-width: 32px }
+      .brand svg { width: 36px }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <svg width="48" height="36" viewBox="0 0 86 64" aria-hidden="true">
+        <circle cx="43" cy="22" r="18" fill="#ffb733"/>
+        <path d="M3 24Q26 23 43 36Q60 23 83 24V53Q60 52 43 63Q26 52 3 53Z" fill="#183e37"/>
+        <path d="M43 37V63" stroke="#fffaf0" stroke-width="3"/>
+      </svg>
+      <span>Learn <em>With You</em></span>
+    </a>
+    <a class="github" href="https://github.com/learn-with-you">GitHub ↗</a>
+  </header>
+  <main>
+    <div class="heading">
+      <h1>Thư viện dự án <span id="count"></span></h1>
+      <nav aria-label="Phân trang đầu danh sách"></nav>
+    </div>
+    <noscript>Vui lòng bật JavaScript để xem danh sách dự án.</noscript>
+    <div id="grid"></div>
+    <nav aria-label="Phân trang cuối danh sách"></nav>
+  </main>
+  <template id="project">
+    <a class="card">
+      <img alt="" loading="lazy">
+      <h2></h2>
+      <time></time>
+    </a>
+  </template>
+  <script src="projects.js"></script>
+  <script>
+    const pageSize = 9;
+    const total = Math.max(1, Math.ceil(projects.length / pageSize));
+    const requested = Number(new URLSearchParams(location.search).get('page'));
+    const page = Number.isInteger(requested) ? Math.max(1, Math.min(requested, total)) : 1;
+    const start = (page - 1) * pageSize;
+    document.title = 'Learn With You · Trang ' + page;
+    document.querySelector('#count').textContent = projects.length;
+
+    const grid = document.querySelector('#grid');
+    const template = document.querySelector('#project');
+    for (const project of projects.slice(start, start + pageSize)) {
+      const card = template.content.firstElementChild.cloneNode(true);
+      card.href = 'pages/' + project.folder + '/index.html';
+      card.querySelector('img').src = project.poster;
+      card.querySelector('h2').textContent = project.title;
+      const time = card.querySelector('time');
+      time.dateTime = project.date;
+      time.textContent = project.date.split('-').reverse().join('/');
+      grid.append(card);
+    }
+
+    function pagination(nav) {
+      function add(number, text, label, className = '') {
+        const active = number === page;
+        const link = number >= 1 && number <= total && !active;
+        const item = document.createElement(link ? 'a' : 'span');
+        item.className = className;
+        item.textContent = text;
+        if (link) item.href = '?page=' + number;
+        if (active) item.setAttribute('aria-current', 'page');
+        if (label) item.setAttribute('aria-label', label);
+        nav.append(item);
+      }
+      add(page - 1, '←', 'Trang trước', 'arrow');
+      let previous = 0;
+      for (let i = 1; i <= total; i++) {
+        if (i !== 1 && i !== total && Math.abs(i - page) > 1) continue;
+        if (i > previous + 1) add(null, '…', null, 'dots');
+        add(i, i, 'Trang ' + i);
+        previous = i;
+      }
+      add(page + 1, '→', 'Trang sau', 'arrow');
+    }
+    if (total > 1) document.querySelectorAll('nav').forEach(pagination);
+  </script>
+</body>
 </html>

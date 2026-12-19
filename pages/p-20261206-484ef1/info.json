@@ -1,0 +1,5 @@
+{
+  "title": "Phương trình Đi-ô-phăng bậc nhất hai ẩn: trả 23 nghìn bằng tờ 2 và 5 nghìn?",
+  "description": "Trả đúng 23 nghìn đồng chỉ bằng tờ 2 nghìn và tờ 5 nghìn: được không? Câu đố đi chợ nhỏ ấy chính là một phương trình Đi-ô-phăng bậc nhất hai ẩn, 2x + 5y = 23, nơi x và y chỉ được là số nguyên.\n\nTrong 60 giây vẽ bằng bút sáp, bạn sẽ thấy cách thử tìm ra hai đáp án (9 tờ 2 nghìn và 1 tờ 5 nghìn, hoặc 4 tờ 2 nghìn và 3 tờ 5 nghìn), vì sao các nghiệm nguyên là những điểm nút cách đều nhau trên một đường thẳng, và quy tắc vàng: phương trình ax + by = c có nghiệm nguyên khi và chỉ khi ước chung lớn nhất của a và b chia hết c. Vì thế 2x + 4y = 23 vô nghiệm.\n\nPhương trình mang tên Đi-ô-phăng (Diophantus), nhà toán học Hy Lạp ở Alexandria khoảng thế kỷ thứ ba. Ngày nay nó có mặt trong bài toán đổi tiền, chia kẹo, đong nước bằng hai chiếc bình, và cả trong mật mã trên mạng.\n\nNguồn tham khảo: Wikipedia\n\n#toanhoc #phuongtrinhdiophantine #hoctoan #nghiemnguyen #khoahoc #Shorts",
+  "url": "https://www.youtube.com/watch?v=rHLHP2CpjYQ"
+}

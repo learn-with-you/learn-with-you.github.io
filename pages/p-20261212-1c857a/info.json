@@ -1,0 +1,5 @@
+{
+  "title": "Gấp giấy 2 lần là tìm ra tâm hình tròn to nhất. Vì sao?",
+  "description": "Gấp mảnh giấy tam giác đúng 2 lần là tìm ra tâm hình tròn to nhất nằm gọn bên trong — vì sao chỉ cần 2 lần?\nĐiểm đó chính là tâm đường tròn nội tiếp tam giác, và hai nếp gấp giấy chính là hai đường phân giác.\n\nGấp sao cho cạnh này nằm khít lên cạnh kia: nếp gấp chia đôi góc, đó là đường phân giác. Mọi điểm trên nếp gấp cách đều hai cạnh của góc ấy.\n\nHai nếp gấp cắt nhau tại một điểm cách đều cả ba cạnh, nên đường phân giác thứ ba chắc chắn cũng đi qua điểm đó (ba đường phân giác đồng quy). Lấy điểm ấy làm tâm, khoảng cách tới một cạnh làm bán kính: ta được đường tròn nội tiếp, hình tròn lớn nhất nằm trong tam giác.\n\nTam giác có ba cạnh 3, 4, 5 thì bán kính bằng mấy? Trả lời ở phần bình luận nhé!\n\nNguồn tham khảo: Illustrativemathematics, Wikipedia, Uga\n\n#hinhhoc #toanhoc #duongtronnoitiep #gapgiay #Shorts",
+  "url": "https://www.youtube.com/watch?v=-gMiP03iAjg"
+}

@@ -1,0 +1,5 @@
+{
+  "title": "Định lý Menelaus: khi nào ba điểm thẳng hàng? Một phép nhân trả lời",
+  "description": "Ba điểm nằm trên ba cạnh của một tam giác. Khi nào chúng thẳng hàng? Định lý Menelaus trả lời bằng một phép nhân duy nhất.\n\nPhim dựng tam giác ABC và ba điểm D, E, F trên các đường thẳng BC, CA, AB, lập ba tỉ số đi vòng quanh tam giác và cho thấy: D, E, F thẳng hàng khi và chỉ khi FA/FB · DB/DC · EC/EA = 1 (đoạn thẳng có hướng). Mọi con số trên màn hình đều được tính từ hình: xoay đường thẳng, kéo một đỉnh, kể cả khi đường thẳng cắt phần kéo dài của cả ba cạnh, tích vẫn bằng 1.\n\nVì sao? Kẻ qua C đường song song với AB cắt DE tại G, áp dụng định lý Ta-lét hai lần, đoạn CG triệt tiêu. Chiều ngược lại: nếu tích bằng 1 thì giao điểm F′ của DE với AB trùng với F.\n\nĐịnh lý mang tên Menelaus xứ Alexandria, trong cuốn sách Sphaerica.\n\nNguồn tham khảo: Wikipedia tiếng Việt\n\n#dinhlymenelaus #hinhhoc #toanhoc #hoctoan #Shorts",
+  "url": "https://www.youtube.com/watch?v=a1-awINM6-E"
+}

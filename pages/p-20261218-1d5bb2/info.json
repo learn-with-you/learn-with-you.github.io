@@ -1,0 +1,5 @@
+{
+  "title": "Một dòng bên lề sách, 358 năm mới giải xong. Vì sao?",
+  "description": "Một dòng Fermat ghi bên lề sách năm 1637, vì sao các nhà toán học mất 358 năm mới giải xong?\nĐó là Định lý lớn Fermat (định lý cuối cùng của Fermat): x mũ n cộng y mũ n bằng z mũ n không có nghiệm nguyên dương khi n lớn hơn 2. Andrew Wiles cùng Richard Taylor chứng minh xong năm 1994.\n\nVới n bằng 2 thì dễ: 3² + 4² = 5², và có vô số bộ ba Pythagoras như thế. Nhưng với mũ 3, mũ 4, không ai tìm ra bộ nào. Khó ở chỗ định lý phải đúng cho vô hạn số mũ: Fermat tự chứng minh mũ 4, Euler mũ 3, máy tính thử tới số mũ 4 triệu, vẫn chưa đủ.\n\nLối ra là một đường vòng: nếu Fermat sai thì sẽ có một đường cong elliptic kỳ quặc, trái với giả thuyết Taniyama–Shimura nối đường cong elliptic với dạng modular. Andrew Wiles bí mật làm 7 năm; bản năm 1993 có lỗ hổng, năm 1994 ông cùng Richard Taylor vá xong, hơn 100 trang. Đề chỉ một dòng, lời giải cần toán học của ba thế kỷ.\n\nĐố bạn: 5 bình cộng 12 bình bằng mấy bình? Trả lời ở phần bình luận nhé!\n\nNguồn tham khảo: Wikipedia, Wikimedia\n\n#toanhoc #Fermat #bianToanHoc #shorts #hoccungban",
+  "url": ""
+}

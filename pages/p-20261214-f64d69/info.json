@@ -1,0 +1,5 @@
+{
+  "title": "Đo diện tích ao mà chân vẫn khô?",
+  "description": "Làm sao đo diện tích ao tam giác mà không cần xuống nước?\nCông thức Heron cho phép tính diện tích tam giác khi biết ba cạnh. Với ba bờ dài 13 m, 14 m và 15 m, ta có nửa chu vi là 21 m.\n\nLấy 21 trừ lần lượt từng cạnh, ta được 8, 7 và 6. Nhân cả ba số với 21 rồi lấy căn bậc hai của tích 7056, ta được diện tích mặt ao là 84 m².\n\nNửa ao là mấy mét vuông? Trả lời ở phần bình luận nhé!\n\nNguồn tham khảo: MathWorld, Mathsisfun\n\n#CongThucHeron #HinhHoc #ToanThucTe #Shorts",
+  "url": "https://www.youtube.com/watch?v=dHZ7dlj3LU8"
+}

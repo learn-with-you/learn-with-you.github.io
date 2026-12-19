@@ -1,0 +1,5 @@
+{
+  "title": "Định lý Stewart: độ dài đoạn nối đỉnh với cạnh đối diện | Chứng minh trong 1 phút",
+  "description": "Kẻ một đoạn thẳng từ đỉnh tam giác xuống cạnh đối diện: nó dài bao nhiêu? Chỉ cần ba cạnh và vị trí điểm chân, định lý Stewart cho ngay câu trả lời.\n\nPhim dựng tam giác thành một cỗ máy thanh dẹt có chốt trượt: đặt tên a, b, c, d, m, n, phát biểu b²m + c²n = a(d² + mn), thấy luật nhân chéo (mỗi cạnh bên bình phương nhân với đoạn nằm xa nó), rồi chứng minh bằng định lý cos: hai góc kề bù ở chân đoạn d nên cos trái dấu, hai số hạng chứa cos triệt tiêu nhau.\n\nKéo chân đoạn thẳng về trung điểm, d thành đường trung tuyến và ta được định lý Apollonius. Matthew Stewart, nhà toán học người Scotland, chứng minh định lý này lần đầu năm 1746; nó là mở rộng của định lý Pythagoras và Apollonius.\n\nNguồn tham khảo: Wikipedia tiếng Việt\n\n#toanhoc #hinhhoc #dinhlystewart #hoctoan #Shorts",
+  "url": "https://www.youtube.com/watch?v=Yirrpgj8scs"
+}

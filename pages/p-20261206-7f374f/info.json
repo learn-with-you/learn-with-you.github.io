@@ -1,0 +1,5 @@
+{
+  "title": "Định lý con bướm: vì sao đôi cánh luôn cân bằng?",
+  "description": "Lấy một dây cung PQ của đường tròn và trung điểm M của nó. Qua M vẽ hai dây cung bất kỳ AB và CD, nối A với D, B với C: một con bướm hiện ra. Hai cánh AD và BC cắt PQ tại X và Y, và M luôn là trung điểm của XY, dù xoay hai dây cung thế nào.\n\nPhim dựng hình bằng mã: mọi độ dài trên màn hình được tính trực tiếp từ hình vẽ. Bạn sẽ xem chứng minh gọn bằng bốn cặp tam giác đồng dạng, phương tích của một điểm và tính chất dãy tỉ số bằng nhau: bình phương tỉ số MX trên MY bằng một.\n\nCuối phim là mở rộng của Sharygin: thay trung điểm bằng hai điểm cách đều hai đầu dây cung, hai đoạn cắt ra vẫn bằng nhau.\n\nNguồn tham khảo: Wikipedia tiếng Việt\n\n#toanhoc #hinhhoc #dinhlyconbuom #hoctoan #Shorts",
+  "url": "https://www.youtube.com/watch?v=EgqUs6l2cO8"
+}

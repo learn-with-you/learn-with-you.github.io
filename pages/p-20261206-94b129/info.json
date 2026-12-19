@@ -1,0 +1,5 @@
+{
+  "title": "Đường thẳng Euler và đường tròn Euler: 3 điểm thẳng hàng, 9 điểm cùng một đường tròn",
+  "description": "Trực tâm, trọng tâm và tâm đường tròn ngoại tiếp được tìm theo ba cách hoàn toàn khác nhau. Vậy mà trong mọi tam giác, ba điểm ấy luôn nằm trên một đường thẳng.\n\nĐặt một cây thước lên tấm tam giác: O, G, H thẳng hàng trên đường thẳng Euler, và GH luôn dài gấp đôi GO. Vì sao? Thu tam giác về tâm G, lật ngược, còn một nửa: mỗi đỉnh rơi vào một trung điểm, đường cao hoá trung trực, nên trực tâm H rơi đúng vào tâm ngoại tiếp O.\n\nTrung điểm N của OH là tâm đường tròn Euler (đường tròn chín điểm), bán kính bằng nửa bán kính ngoại tiếp. Đường tròn này đi qua ba trung điểm cạnh, ba chân đường cao và ba trung điểm của các đoạn nối đỉnh với trực tâm. Với tam giác đều, cả bốn điểm O, G, N, H trùng làm một.\n\nNguồn tham khảo: Wikipedia, Wikipedia tiếng Việt\n\n#hinhhoc #duongthangEuler #toanhoc #hoctoan #Shorts",
+  "url": "https://www.youtube.com/watch?v=DEKtuWwSpKQ"
+}
